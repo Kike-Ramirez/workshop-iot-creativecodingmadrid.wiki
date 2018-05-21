@@ -1,1 +1,1 @@
-[PDF Document](workshop-iot-creativecodingmadrid/Documents/IOT - Creative Coding Madrid.pdf)
+[PDF Document](/workshop-iot-creativecodingmadrid/Documents/IOT - Creative Coding Madrid.pdf)
