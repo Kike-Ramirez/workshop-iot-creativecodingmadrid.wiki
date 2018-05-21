@@ -39,5 +39,5 @@ Spring Meeting Creative Coding Madrid PDF Festival, Matadero, Madrid.
 ![Raspberry PI 3](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/images/raspberrypi-3-hardware-600.jpg)
 
 [**2. nodeMCU**](http://nodemcu.com/index_en.html)
-![nodeMCU](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/IOT%20Node/images/nodeMCU.jpg)
+![nodeMCU](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/images/nodeMCU.jpg)
 
