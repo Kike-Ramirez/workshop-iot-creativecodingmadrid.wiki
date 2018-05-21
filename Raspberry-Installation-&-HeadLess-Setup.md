@@ -36,6 +36,14 @@ Other **correct** options:
 1. Using your WIFI Router admind site (normally 192.168.0.1 or 192.168.1.1, or similar - Google your ISP to get more info).
 2. Using Adafruit's PIFinder app. You can download it here: https://github.com/adafruit/Adafruit-Pi-Finder/releases/tag/3.0.0
 
+![PIFinder Extracted Folder](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/Raspberry%20PI%20Headless%20Setup/images/PIFinderExtractedFolder.png?raw=true)
+
+![PIFinder Start](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/Raspberry%20PI%20Headless%20Setup/images/PIFinderStart.png?raw=true)
+
+![PIFinder Searching](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/Raspberry%20PI%20Headless%20Setup/images/PIFinderSearching.png?raw=true)
+
+![PIFinder Found](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/Raspberry%20PI%20Headless%20Setup/images/PIFinderSearching.png?raw=true)
+
 ## Update your PI Software
 
 1. Open a SSH connection (you can use PIFinder to do it, just press "SSH" bottom once it is found)
@@ -45,10 +53,13 @@ Other **correct** options:
 `sudo apt-get upgrade -y && sudo apt-get dist-upgrade -y`
 `sudo apt-get autoremove`
 
+![Update](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/Raspberry%20PI%20Headless%20Setup/images/PIFinderUpdateUpgrade.png?raw=true)
 
 3. Set Raspberry PI parameters using raspi-config app:
 
 `sudo raspi-config`
+
+![raspi-config](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/blob/master/Raspberry%20PI%20Headless%20Setup/images/raspiConfig.png?raw=true)
 
 * You should configure following items: 
 * Set a new hostname, for example "iotServerHome" is a good one.
