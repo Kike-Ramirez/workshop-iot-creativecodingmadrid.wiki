@@ -17,7 +17,7 @@ Spring Meeting Creative Coding Madrid PDF Festival, Matadero, Madrid.
 
 ## Contents
 1. Workshop presentation
-2. Raspberry Installation & HeadLess Setup
+2. [Installation & Headless Setup](https://github.com/Kike-Ramirez/workshop-iot-creativecodingmadrid/wiki/Raspberry-Installation-&-HeadLess-Setup)
 3. Raspberry Backend Installation & Setup Tutorial
 4. Raspberry IO Gateway Installation & Setup Tutorial
 5. Temperature & Sensor Node Installation & Setup Tutorial
